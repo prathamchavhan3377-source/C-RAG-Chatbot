@@ -1,0 +1,11 @@
+venv/
+.venv/
+pratham/
+__pycache__/
+*.pyc
+.env
+*.pkl
+*.joblib
+*.pt
+*.bin
+.streamlit/
